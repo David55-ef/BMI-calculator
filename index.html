@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VitalBMI - Smart Health Calculator</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./CSS/style.css" />
+  </head>
+
+  <body>
+    <div class="bg-animation">
+      <div class="shape"></div>
+      <div class="shape"></div>
+      <div class="shape"></div>
+      <div class="shape"></div>
+      <div class="shape"></div>
+    </div>
+
+    <header>
+      <div class="logo">VitalBMI</div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#news">Health News</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Your Health Starts With Awareness</h1>
+        <p>Live BMI Monitoring with Smart Visual Feedback</p>
+        <button onclick="scrollToCalculator()">Check Your BMI</button>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <h2>What is BMI?</h2>
+      <p>
+        Body Mass Index (BMI) is a numerical value derived from an individual's
+        weight and height. It serves as a global health screening tool that
+        categorizes individuals into Underweight, Normal, Overweight, or Obese
+        ranges.
+      </p>
+    </section>
+
+    <section id="calculator">
+      <h2>BMI Calculator</h2>
+
+      <div class="calculator">
+        <input type="number" id="weight" placeholder="Enter Weight (kg)" />
+        <input
+          type="number"
+          step="0.01"
+          id="height"
+          placeholder="Enter Height (m)"
+        />
+        <button onclick="calculateBMI()">Calculate BMI</button>
+
+        <div class="meter-container">
+          <div class="meter" id="meter"></div>
+        </div>
+
+        <div class="result" id="result"></div>
+      </div>
+    </section>
+
+    <section id="news">
+      <h2>Latest Health Insights</h2>
+
+      <div class="news-grid">
+        <div class="news-card">
+          <h3>Healthy Eating Trends</h3>
+          <p>
+            Whole foods and reduced sugar intake improve long-term metabolic
+            health.
+          </p>
+        </div>
+
+        <div class="news-card">
+          <h3>Daily Exercise Impact</h3>
+          <p>
+            30 minutes of moderate activity significantly lowers obesity risk.
+          </p>
+        </div>
+
+        <div class="news-card">
+          <h3>Mental Health & Weight</h3>
+          <p>
+            Stress management plays a major role in maintaining healthy body
+            weight.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features">
+      <h2>Why Choose VitalBMI?</h2>
+      <div class="news-grid">
+        <div class="news-card">
+          <h3>Smart Visual Feedback</h3>
+          <p>Instant meter-based BMI visualization for better understanding.</p>
+        </div>
+        <div class="news-card">
+          <h3>Responsive Design</h3>
+          <p>Works beautifully across desktop, tablet, and mobile devices.</p>
+        </div>
+        <div class="news-card">
+          <h3>Real-Time Calculation</h3>
+          <p>
+            Accurate and instant BMI computation using optimized JavaScript
+            logic.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how">
+      <h2>How It Works</h2>
+      <p>
+        Enter your weight and height. Our system calculates your Body Mass Index
+        using the global BMI formula and visually categorizes your health
+        status.
+      </p>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials">
+      <h2>What Users Say</h2>
+      <div class="news-grid">
+        <div class="news-card">
+          <p>VitalBMI helped me understand my health better!</p>
+          <strong>- Ejeka Kingsley</strong>
+        </div>
+        <div class="news-card">
+          <p>Clean design and very easy to use.</p>
+          <strong>- Victoria Olusegun</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="news-card">
+        <h3>Is BMI 100% accurate?</h3>
+        <p>
+          BMI is a screening tool. It does not directly measure body fat but
+          provides a useful health indicator based on your height-to-weight
+          ratio.
+        </p>
+      </div>
+
+      <div class="news-card">
+        <h3>What is a "Normal" BMI range?</h3>
+        <p>
+          According to the World Health Organization (WHO), a healthy BMI for
+          most adults falls between 18.5 and 24.9.
+        </p>
+      </div>
+
+      <div class="news-card">
+        <h3>Does BMI apply to athletes?</h3>
+        <p>
+          BMI may overestimate body fat in athletes or people with high muscle
+          mass, as muscle weighs more than fat. It is best used as a general
+          guide.
+        </p>
+      </div>
+
+      <div class="news-card">
+        <h3>How often should I check my BMI?</h3>
+        <p>
+          Checking once a month is usually sufficient. Focus on long-term trends
+          rather than daily fluctuations in weight.
+        </p>
+      </div>
+
+      <div class="news-card">
+        <h3>Why is my height needed for the calculation?</h3>
+        <p>
+          BMI measures how much "mass" you have relative to your frame. A taller
+          person can weigh more than a shorter person while maintaining the same
+          health category.
+        </p>
+      </div>
+
+      <div class="news-card">
+        <h3>What should I do if my BMI is high?</h3>
+        <p>
+          If your BMI falls in the Overweight or Obese category, it is a sign to
+          consult a healthcare provider for a professional assessment of your
+          metabolic health.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p>Email: support@vitalbmi.com</p>
+      <p>Phone: +234 901 824 5357</p>
+    </section>
+
+    <footer>
+      <p>© 2026 VitalBMI | Designed by Dark Side</p>
+    </footer>
+
+    <script src="./JS/apps.js"></script>
+    >
+  </body>
+</html>

@@ -1,0 +1,155 @@
+:root {
+  --primary: #1abc9c;
+  --secondary: #16a085;
+  --under: #3498db;
+  --normal: #2ecc71;
+  --over: #f39c12;
+  --obese: #e74c3c;
+  --dark: #2c3e50;
+  --light: #f4fdf9;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background: var(--light);
+  color: var(--dark);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+  position: fixed;
+  width: 100%;
+  background: white;
+  padding: 20px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  z-index: 1000;
+}
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--primary);
+}
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: var(--dark);
+  font-weight: 500;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: var(--primary);
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: url("https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&q=80")
+    center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 10%;
+}
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+.hero button {
+  padding: 12px 25px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+/* REUSABLE SECTIONS */
+section {
+  padding: 80px 10%;
+  text-align: center;
+}
+section h2 {
+  margin-bottom: 40px;
+  color: var(--secondary);
+  font-size: 32px;
+}
+
+/* CARDS GRID SYSTEM (Used for News, Features, Testimonials, FAQ) */
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+.news-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+.news-card:hover {
+  transform: translateY(-10px);
+}
+
+/* CALCULATOR */
+.calculator {
+  background: white;
+  padding: 40px;
+  max-width: 500px;
+  margin: auto;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+.calculator input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+.calculator button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: var(--primary);
+  color: white;
+  cursor: pointer;
+}
+
+/* RESPONSIVE MEDIA QUERIES */
+@media (max-width: 768px) {
+  header {
+    padding: 15px 5%;
+    flex-direction: column;
+  }
+  nav {
+    margin-top: 10px;
+  }
+  nav a {
+    margin: 0 10px;
+  }
+  .hero h1 {
+    font-size: 32px;
+  }
+  section {
+    padding: 60px 5%;
+  }
+  .news-grid {
+    grid-template-columns: 1fr;
+  }
+}
